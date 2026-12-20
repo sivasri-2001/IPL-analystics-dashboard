@@ -26,3 +26,6 @@ Data Cleaning · Data Analysis · SQL Querying · Trend Analysis · Data Visuali
 The project report and supporting analysis files can be added to this repository as they are prepared.
 
 ---
+## Connect
+
+[LinkedIn – Sivasrinithi J](https://www.linkedin.com/in/siva-srinithi-j-29a530388)
